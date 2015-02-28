@@ -44,3 +44,13 @@ e.g. `5 -> 5 16 8 4 2 1`
     1P3
      h 
     5P7
+
+## [Print a Christmas tree of height N](https://codegolf.stackexchange.com/questions/4244/code-golf-christmas-edition-how-to-print-out-a-christmas-tree-of-height-n)
+
+    I:&TZv:" "*o:&:&$-2*P"*"*oaoMt
+    " "&~<H*`*
+
+2 bytes shorter with the newer `V`:
+
+    IV_TZv:" "*o:_$-2*P"*"*oaoMt
+    " "_~<H*`*
