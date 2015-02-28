@@ -66,7 +66,6 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | g | Num | Num | | Pop `y,x` and push the instruction at `x,y` |
 | h | Any | | | Output top as num, space-sep |
 | i | | | | Read num from STDIN |
-| k | | | | Push `"` (34) |
 | l | | | | Push length of stack |
 | m | | | | Push -1 |
 | n | Any | | | Output as num, space-sep |
