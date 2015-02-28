@@ -20,7 +20,7 @@ Similarly, `@` on an empty stack pushes three zeroes.
 
 ## Newlines
 
-Output does **not** have a trailing newline, by default.
+Output does **not** have a trailing newline by default.
 
 # Output
 
