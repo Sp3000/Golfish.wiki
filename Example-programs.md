@@ -6,7 +6,7 @@
 
 ## Quine
 
-    "K$H
+    '3d*$H
 
 ## Printing the lowercase alphabet
 
