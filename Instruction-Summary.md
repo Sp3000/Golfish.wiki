@@ -84,7 +84,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | --- | --- | --- | --- | --- |
 | S% | Num | Num | | GCD |
 | S+ | Array | | Reduce + |
-| S* | Array of Nums | | Reduce * |
+| S* | Array | | Reduce * (only for array of nums) |
 | S2 | | | | Push e |
 | S3 | | | | Push pi |
 | S? | Any | Any | | Execute next without popping if arg1 else pop and skip 1 |
