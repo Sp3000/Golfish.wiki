@@ -54,3 +54,7 @@ e.g. `5 -> 5 16 8 4 2 1`
 
     IV_TZv:" "*o:_$-2*P"*"*oaoMt
     " "_~<H*`*
+
+## Deadfish interpreter
+
+    0T:28X=q~0:0(q~0iC;:`i=3Q~Pt:`d=3Q~Mt:`s=4Q~:*t:`o=3Q~:Snaot
