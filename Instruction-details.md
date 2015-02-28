@@ -18,6 +18,10 @@ outputs `-1`. This is because `M` pops `x` from the stack and pushes `x-1` — i
 
 Similarly, `@` on an empty stack pushes three zeroes.
 
+## Newlines
+
+Output does **not** have a trailing newline, by default.
+
 # Output
 
 ## n
