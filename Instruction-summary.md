@@ -46,6 +46,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | H | | | | Halt and output stack as chars |
 | I | | | | Push eval input (currently only works for ints) |
 | J | Num | Num | Any | Conditional jump `@@?.~~` |
+| K | Num | | | Copy the top n elements |
 | M | Num | | | Decrement (minus one) |
 | N | Any | | | Not |
 | P | Num | | | Increment (plus one) |
@@ -66,6 +67,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | g | Num | Num | | Pop `y,x` and push the instruction at `x,y` |
 | h | Any | | | Output top as num, space-sep |
 | i | | | | Read num from STDIN |
+| k | Num | | | Copy the nth element down, 0th being top |
 | l | | | | Push length of stack |
 | m | | | | Push -1 |
 | n | Any | | | Output as num, space-sep |
