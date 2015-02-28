@@ -85,7 +85,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | S% | Num | Num | | GCD |
 | S2 | | | | Push e |
 | S3 | | | | Push pi |
-| S? | Any | Any | Execute next without popping if arg1 else pop and skip 1 |
+| S? | Any | Any | | Execute next without popping if arg1 else pop and skip 1 |
 | SD | | | | Debug; print stack |
 | SP | Num | | | Push 1 if probably prime else 0 |
 | Sl | Num | Num | | Logarithm |
