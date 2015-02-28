@@ -9,7 +9,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | # | | | | Mirror |
 | $ | | | | Swap top 2 |
 | % | Num | Num | | Modulo |
-| & | | | | Register |
+| & | | | | Stack-specific register |
 | ' | | | | Num parse - push nums directly onto stack |
 | ( | Num | Num | | Less than |
 | | Array | Array | | |
@@ -44,3 +44,50 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | G | Num | | | Range; push `[0 ... n-1]` |
 | | Array | | | Array length |
 | H | | | | Halt and output stack as chars |
+| I | | | | Push eval input (currently only works for ints) |
+| J | Num | Num | Any | Conditional jump `@@?.~~` |
+| M | Num | | | Decrement (minus one) |
+| N | Any | | | Not |
+| P | Num | | | Increment (plus one) |
+| Q | Num | Any | | Conditional leap; execute next if truthy, else skip next `n` |
+| S | | | | Switch next instruction behaviour |
+| T | | | | Set teleport bookmark, saving pos/dir |
+| X | Num | Num | | Exponentiation |
+| | Array | Num | | Index |
+| | Num | Array | | |
+| Z | Any | | | Zero?; execute next if falsy `:?!` |
+| [ | Num | | | Move the top `n` elements to a new stack |
+| \ | | | | Mirror |
+| ] | | | | Remove current stack, moving elements to underlying stack (clear stack if bottom) |
+| ^ | | | | Arrow |
+| _ | | | | Mirror |
+| ` | | | | Escape next as num |
+| a-f | | | | Push 10-15 respectively |
+| g | Num | Num | | Pop `y,x` and push the instruction at `x,y` |
+| h | Any | | | Output top as num, space-sep |
+| i | | | | Read num from STDIN |
+| k | | | | Push `"` (34) |
+| l | | | | Push length of stack |
+| m | | | | Push -1 |
+| n | Any | | | Output as num, space-sep |
+| o | Any | | | Output as ASCII char |
+| p | Num | Num | Num | Pop `y,x,v` and put `v` at `x,y` |
+| q | Any | | | Conditional bound; execute next if truthy, else skip 2 |
+| r | | | | Reverse stack |
+| t | | | | Teleport to last `T` bookmark |
+| v | | | | Arrow |
+| x | | | | Random direction |
+| { | | | | Shift stack left |
+| \| | | | | Mirror |
+| } | | | | Shift stack right |
+| ~ | | | | Pop and discard |
+| --- | --- | --- | --- | --- |
+| S% | Num | Num | | GCD |
+| S2 | | | | Push e |
+| S3 | | | | Push pi |
+| S? | Any | Any | Execute next without popping if arg1 else pop and skip 1 |
+| SD | | | | Debug; print stack |
+| SP | Num | | | Push 1 if probably prime else 0 |
+| Sl | Num | Num | | Logarithm |
+| Sn | Any | | | Output as num with no sep |
+| Sx | Num | Num | | Push random integer in range |
