@@ -53,7 +53,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | S | | | | Switch next instruction behaviour |
 | T | | | | Set teleport bookmark, saving pos/dir |
 | X | Num | Num | | Exponentiation |
-| | Array | Num | | Index |
+| | Array | Num | | Find index in array |
 | | Num | Array | | |
 | Z | Any | | | Zero?; execute next if falsy, pushing condition back on `:?!` |
 | [ | Num | | | Move the top `n` elements to a new stack |
