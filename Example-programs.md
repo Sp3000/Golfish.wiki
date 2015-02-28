@@ -8,6 +8,16 @@
 
     '3d*}H
 
+## Fibonacci sequence
+
+Infinite stream:
+
+    01T:n:}+t
+
+nth Fibonacci number:
+
+    01IT:Nq~hM}:@+{t
+
 ## Printing the lowercase alphabet
 
     `{G`a(H
