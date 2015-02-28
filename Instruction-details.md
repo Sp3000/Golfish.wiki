@@ -21,7 +21,7 @@ Similarly, `@` on an empty stack pushes three zeroes.
 
 ## Escaping in string parsing
 
-You can use backtick `` ` `` to escaping a character when using `'` or `"`. The chars which can be escaped are `` nr` `` and the quote character itself. For example:
+You can use backtick `` ` `` to escape a character when using `'` or `"`. The chars which can be escaped are `` nr` `` and the quote character itself. For example:
 
     "`n`r`'`"```1"
 
