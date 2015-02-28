@@ -47,12 +47,14 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | I | | | | Push eval input (currently only works for ints) |
 | J | Num | Num | Any | Conditional jump `@@?.~~` |
 | K | Num | | | Copy the top n elements |
+| L | | | | Read line |
 | M | Num | | | Decrement (minus one) |
 | N | Any | | | Not |
 | P | Num | | | Increment (plus one) |
 | Q | Num | Any | | Conditional leap; execute next if truthy, else skip next `n` |
 | S | | | | Switch next instruction behaviour |
 | T | | | | Set teleport bookmark, saving pos/dir |
+| V | | | | Copy the top element and save into next char as variable |
 | X | Num | Num | | Exponentiation |
 | | Array | Num | | Find index in array |
 | | Num | Array | | |
