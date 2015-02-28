@@ -13,11 +13,11 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | ' | | | | Num parse - push nums directly onto stack |
 | ( | Num | Num | | Less than |
 | | Array | Array | | |
-| | Num | Array | | Slice, `L[:n]` |
+| | Num | Array | | Slice, `L[n:]` |
 | | Array | Num | | |
 | ) | Num | Num | | Greater than |
 | | Array | Array | | |
-| | Num | Array | | Slice, `L[n:]` |
+| | Num | Array | | Slice, `L[:n]` |
 | | Array | Num | | |
 | * | Num | Num | | Multiply |
 | | Num | Array | | Replicate `[1 2 3] 2 -> [1 2 3 1 2 3]` |
