@@ -17,6 +17,13 @@ For example, the code below
 
 is an infinite loop as the IP moves leftward, wraps around to the `v`, moves downward, moves rightward, wraps around to the `^`, then moves upward back to the initial `<`.
 
+# Data types
+
+There are two main data types in Golfish:
+
+* Nums: A mashup of int/char/float (and, to an extent, complex)
+* Arrays
+
 # Memory
 
 Golfish operates on a stack of stacks, with the current stack being the topmost. Initially there is a single empty stack, but new stacks can be created with the `[` instruction. On the other hand, `]` removes the top stack, moving its values to the underlying stack. This allows for recursion.
