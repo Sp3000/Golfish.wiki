@@ -55,7 +55,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | X | Num | Num | | Exponentiation |
 | | Array | Num | | Index |
 | | Num | Array | | |
-| Z | Any | | | Zero?; execute next if falsy, without popping `:?!` |
+| Z | Any | | | Zero?; execute next if falsy, pushing condition back on `:?!` |
 | [ | Num | | | Move the top `n` elements to a new stack |
 | \ | | | | Mirror |
 | ] | | | | Remove current stack, moving elements to underlying stack (clear stack if bottom) |
