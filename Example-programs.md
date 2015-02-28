@@ -58,3 +58,10 @@ e.g. `5 -> 5 16 8 4 2 1`
 ## Deadfish interpreter
 
     0T:28X=q~0:0(q~0iC;:`i=3Q~Pt:`d=3Q~Mt:`s=4Q~:*t:`o=3Q~:Snaot
+
+## Can you Golf Golf?
+
+    Tl99+=?v35Sx
+    `H=?h~t>lA:S+
+
+`99+` can be replaced with an escape for one byte shorter.
