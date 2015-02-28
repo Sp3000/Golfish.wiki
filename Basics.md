@@ -3,7 +3,7 @@
 Golfish is based on the esoteric progamming language ><>. It's not designed to compete directly with CJam/GolfScript/Pyth — in fact, in many cases it absolutely can't. Instead, the point of Golfish is that it's (hopefully) an interesting language to program in :)
 
 # Instruction execution
-In Golfish, code consists of instructions laid out in a 2D grid. The grid extends infinitely in all four directions, though the negative parts are rarely, if ever, used. The top left of the code is `(0, 0)`.
+In Golfish, code consists of instructions laid out in a 2D grid. The grid extends infinitely down and to the right -- code in negative regions will not be executed. The top left of the code is `(0, 0)`.
 
 The instruction pointer (IP) starts at `(-1, 0)`, just before the first instruction, and is initially facing rightward. On each tick, the IP moves forward one square before executing the next instruction. The grid is toroidal, and if the IP reaches the end of the code it wraps around, coming back from the opposite side.
 
