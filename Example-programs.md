@@ -38,3 +38,9 @@ e.g. `5 -> 5 16 8 4 2 1`
 ## [196 algorithm](http://codegolf.stackexchange.com/q/159/21487)
 
     IaB::1[ArlA]:@=qSn;aB$aB+!
+
+## [Reading code in 8 ways to output 8 numbers](https://codegolf.stackexchange.com/questions/46932/reading-code-in-8-ways-to-output-8-numbers)
+
+    1P3
+     h 
+    5P7
