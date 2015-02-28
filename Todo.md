@@ -2,3 +2,5 @@
 * Use deepcopy for `*`
 * Uncons
 * Get element at index
+* Implement AKS for `SP`
+* Implement `p` for arrays
