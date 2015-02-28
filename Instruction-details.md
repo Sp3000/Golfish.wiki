@@ -43,4 +43,4 @@ outputs
 
 In both cases, there are no trailing spaces on the ends of any line.
 
-For array, each element is outputted individually, and recursively.
+For arrays, each element is outputted individually, and recursively.
