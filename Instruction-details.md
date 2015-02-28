@@ -1,3 +1,4 @@
+# Important details
 ## Skipping s-instructions
 
 For the purposes of skipping, instructions switched with `S` count as a single two-char instruction. For example,
@@ -17,6 +18,19 @@ For example,
 outputs `-1`. This is because `M` pops `x` from the stack and pushes `x-1` — if the stack is empty, then 0 is popped and hence `-1` will be pushed.
 
 Similarly, `@` on an empty stack pushes three zeroes.
+
+## Escaping in string parsing
+
+You can use backtick `` ` `` to escaping a character when using `'` or `"`. The chars which can be escaped are `` nr` `` and the quote character itself. For example:
+
+    "`n`r`'`"```1"
+
+results in the array
+
+    [10 13 96 39 34 96 96 49]
+     \n \r  `  '  "  `  `  1
+
+Note that the `'` and `1` are not escaped, causing the backtick to be pushed as well.
 
 ## Newlines
 
