@@ -28,14 +28,15 @@ nth Fibonacci number:
 
 e.g. `5 -> 5 16 8 4 2 1`
 
+## Nth pair of twin primes
+
+    1ITZv$::SP$2+SP*3Q{M$P$t
+    MnPh>~:
+
 ## [Sierpinskified code](https://codegolf.stackexchange.com/questions/47063/sierpinskified-code)
 
     P`v00p
     >3Slh 
-
-## [Write a quine in plain English](https://codegolf.stackexchange.com/questions/47091/write-a-quine-in-plain-english)
-
-    "koHl
 
 ## Primes under 1000
 
