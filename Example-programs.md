@@ -1,5 +1,3 @@
-# Version 0.2
-
 ## Hello World
 
     "Hello, World!
@@ -80,4 +78,9 @@ e.g. `5 -> 5 16 8 4 2 1`
 ## [Letters of word in alphabetical order](https://codegolf.stackexchange.com/questions/47201/check-whether-letters-of-word-are-in-alphabetical-order)
 
     iCv:`@@@``)3Q` +-:@@)?t0h
+    h1<
+
+Down the line (`SL = lowercase`):
+
+    iCvSL:@@)?t0h
     h1<
