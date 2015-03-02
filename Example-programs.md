@@ -84,3 +84,7 @@ Down the line (`SL = lowercase`):
 
     iCvSL:@@)?t0h
     h1<
+
+## [Invert binary string](https://codegolf.stackexchange.com/questions/30361/the-shortest-code-to-invert-a-binary-string)
+
+    iC;2%NSn
