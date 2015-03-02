@@ -81,5 +81,3 @@ e.g. `5 -> 5 16 8 4 2 1`
 
     iCv:`@@@``)3Q` +-:@@)?t0h
     h1<
-
-This makes me think that `@` should rotate the other way...
