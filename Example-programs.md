@@ -88,3 +88,7 @@ Down the line (`SL = lowercase`):
 ## [Invert binary string](https://codegolf.stackexchange.com/questions/30361/the-shortest-code-to-invert-a-binary-string)
 
     iC;2%NSn
+
+## [Staircase](https://codegolf.stackexchange.com/questions/47241/the-staircase-challenge)
+
+    cc+TVNCH~" "N*"_"5*"|"Ncc+(*a" "NM*"|"++4*N0)*aN6-t
