@@ -92,3 +92,5 @@ Down the line (`SL = lowercase`):
 ## [Staircase](https://codegolf.stackexchange.com/questions/47241/the-staircase-challenge)
 
     cc+TVNCH~" "N*"_"5*"|"Ncc+(*a" "NM*"|"++4*N0)*aN6-t
+
+Can save 2 bytes by switching `cc+` with `chr(24)`.
