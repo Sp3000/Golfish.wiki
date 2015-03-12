@@ -94,3 +94,7 @@ Down the line (`SL = lowercase`):
     cc+TVNCH~" "N*"_"5*"|"Ncc+(*a" "NM*"|"++4*N0)*aN6-t
 
 Can save 2 bytes by switching `cc+` with `` `chr(24)``.
+
+## [Print number triangle](http://codegolf.stackexchange.com/q/47657/21487)
+
+    I2T2KM(?;:G1(naoPt
