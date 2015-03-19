@@ -1,10 +1,10 @@
 ## Hello World
 
-    'Hello, World!
+    "Hello, World!
 
 ## Quine
 
-    '3d*}H
+    "`!P}H
 
 ## Fibonacci sequence
 
@@ -56,8 +56,8 @@ e.g. `5 -> 5 16 8 4 2 1`
 
 ## [Print a Christmas tree of height N](https://codegolf.stackexchange.com/questions/4244/code-golf-christmas-edition-how-to-print-out-a-christmas-tree-of-height-n)
 
-    IV_TZv:" *o:_$-2*P"**oaoMt
-      "_~<H*`*
+    IV_TZv:' *o:_$-2*P'**oaoMt
+      '_~<H*`*
 
 ## Deadfish interpreter
 
@@ -86,7 +86,7 @@ Down the line (`SL = lowercase`):
 
 ## [Staircase](https://codegolf.stackexchange.com/questions/47241/the-staircase-challenge)
 
-    cc+TVNCH~" N*"_5*"|Ncc+(*a" NM*"|++4*N0)*aN6-t
+    cc+TVNCH~' N*'_5*'|Ncc+(*a' NM*'|++4*N0)*aN6-t
 
 Can save 2 bytes by switching `cc+` with `` `chr(24)``.
 
