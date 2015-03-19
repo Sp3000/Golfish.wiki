@@ -5,12 +5,12 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | Instr. | Arg1 | Arg2 | Arg3 | Details |
 | --- | --- | --- | --- | --- |
 | ! | | | | Trampoline - skip next instruction |
-| " | | | | Escape to array |
+| " | | | | String/array parsing |
 | # | | | | Mirror |
 | $ | | | | Swap top 2 |
 | % | Num | Num | | Modulo |
 | & | | | | Stack-specific register |
-| ' | | | | String/array parsing |
+| ' | | | | Escape to string/array |
 | ( | Num | Num | | Less than |
 | | Array | Array | | |
 | | Num | Array | | Slice, `L[n:]` |
