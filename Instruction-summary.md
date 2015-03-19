@@ -64,7 +64,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | \ | | | | Mirror |
 | ] | | | | Remove current stack, moving elements to underlying stack (clear stack if bottom) |
 | ^ | | | | Arrow |
-| _ | | | | Mirror |
+| _ | | | | |
 | ` | | | | Escape next as num |
 | a-f | | | | Push 10-15 respectively |
 | g | Num | Num | | Pop `y,x` and push the instruction at `x,y` |
@@ -82,7 +82,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | v | | | | Arrow |
 | x | | | | Random direction |
 | { | | | | Shift stack left |
-| \| | | | | Mirror |
+| \| | | | | |
 | } | | | | Shift stack right |
 | ~ | | | | Pop and discard |
 | --- | --- | --- | --- | --- |
