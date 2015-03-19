@@ -98,3 +98,7 @@ Can save 2 bytes by switching `cc+` with `` `chr(24)``.
 ## [Print number triangle](http://codegolf.stackexchange.com/q/47657/21487)
 
     I2T2KM(?;:G1(naoPt
+
+## Count number of 1 bits
+
+    I2BS+h
