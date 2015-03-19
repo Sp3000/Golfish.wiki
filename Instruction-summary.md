@@ -55,6 +55,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | S | | | | Switch next instruction behaviour |
 | T | | | | Set teleport bookmark, saving pos/dir |
 | V | | | | Copy the top element and save into next char as variable |
+| W | Any | | Wrap in array |
 | X | Num | Num | | Exponentiation |
 | | Array | Num | | Find index in array |
 | | Num | Array | | |
