@@ -41,6 +41,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | B | Num | Num | | Base convert to array |
 | | Array | Num | | Base convert to num |
 | C | Num | | | EOF check `:0(?` with pop if negative |
+| D | Num | Num | | Int division |
 | G | Num | | | Range; push `[0 ... n-1]` |
 | | Array | | | Array length |
 | H | | | | Halt and output stack as chars |
