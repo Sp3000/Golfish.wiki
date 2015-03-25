@@ -2,3 +2,4 @@
 * Backticks escape chars in string parsing
 * `"` no longer string parses
 * `|` and `_` no longer act as mirrors.
+* `@` rotates in the opposite direction, moving the third element down to the top.
