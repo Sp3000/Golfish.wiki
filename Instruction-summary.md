@@ -45,7 +45,7 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | | Array | | | Array length |
 | H | | | | Halt and output stack as chars |
 | I | | | | Push eval input (currently only works for ints) |
-| J | Num | Num | Any | Conditional jump `@@?.~~` |
+| J | Num | Num | Any | Conditional jump `@?.~~` |
 | K | Num | | | Copy the top n elements |
 | L | | | | Read line |
 | M | Num | | | Decrement (minus one) |
