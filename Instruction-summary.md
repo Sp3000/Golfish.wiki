@@ -93,8 +93,9 @@ Note: Arg1 is the top of the stack. Blank cells indicate same as above.
 | S2 | | | | Push e |
 | S3 | | | | Push pi |
 | S? | Any | Any | | Execute next without popping if arg1 else pop and skip 1 |
-| SD | | | | Debug; print stack |
+| SD | Num | Num | | Divmod |
 | SP | Num | | | Push 1 if probably prime else 0 |
+| Sd | | | | Debug; print stack |
 | Sl | Num | Num | | Logarithm |
 | Sn | Any | | | Output as num with no sep |
 | Sx | Num | Num | | Push random integer in range |
