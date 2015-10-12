@@ -35,30 +35,3 @@ Note that the `'` and `1` are not escaped, causing the backtick to be pushed as 
 ## Newlines
 
 Output does **not** have a trailing newline by default.
-
-# Output
-
-## n
-
-Outputs the top of the stack as nums, space-separated.
-
-Specifically, the num is outputted, but a space is pushed onto the output buffer. If the next output does not start with whitespace, then the space is printed before the new output. This means that
-
-    321nnn;
-
-outputs
-
-    1 2 3
-
-Similarly,
-
-    321nnnao654nnn;
-
-outputs
-
-    1 2 3
-    4 5 6
-
-In both cases, there are no trailing spaces on the ends of any line.
-
-For arrays, each element is outputted individually, and recursively.
