@@ -18,17 +18,17 @@ nth Fibonacci number:
 
 ## Printing the lowercase alphabet
 
-    `aT:o:`z=?;Pt
+    `aT:o:`Z=?;Pt
 
 ## Collatz sequence
 
-    IT:NM:z;P3*:2%qPt6,t
+    IT:NM:Z;P3*:2%qPt6,t
 
 e.g. `5 -> 5 16 8 4 2 1`
 
 ## Nth pair of twin primes
 
-    1IT:zv$::SP$2+SP*3Q{M$P$t
+    1IT:Zv$::SP$2+SP*3Q{M$P$t
     :MNPh>~
 
 ## Primes under 1000
