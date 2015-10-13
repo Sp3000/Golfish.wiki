@@ -52,3 +52,6 @@ If a floating point number can be an integer, it should always be converted to a
 * `"'` are quotes which toggle string parsing. As such, `5R"H` should print `H5R`, but `4R"H` should print nothing
 * `123456783R` should add an additional `[1 2 3 4 26]` to the stack
 * `5R?` should simulate a behaviour like Python's `all`: 5 values are popped and if any are truthy, the next instruction is executed. `0R?` should always execute the next instruction.
+* Halt-and-print instructions should only print once, since the program's already halted after the first iteration.
+
+I'll put up detailed explanations for each later, but if any are ambiguous and you'd like to know more feel free to contact me.
