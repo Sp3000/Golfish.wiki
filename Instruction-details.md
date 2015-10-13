@@ -1,24 +1,24 @@
 I wanted to have a solid, language-agnostic spec so that the language can be implemented as unambiguously as possible. If there are any ambiguities, please contact me/post an issue.
 
-# ` ` (space)
+### ` ` (space)
 
 Space is a no-op, so the IP will continue in the direction it was going. Unlike ><>, performing `g` on a cell that was originally a space in the code should push 32, not 0.
 
-# `!`
+### `!`
 
 A trampoline that skips the next instruction. Note that `S` instructions are treated as a single instruction, so this made lead to skipping two chars.
 
-# `"'`
+### `"'`
 
 Toggle string parsing. Parsing continues until the same quote char is met again. The quote chars themselves are not pushed.
 
 `\`` (backtick) is an escape character that can be used to escape `\`` itself, `n` (pushing LF ASCII 10), `r` (pushing CR ASCII 13) and the quote char itself. A use of backtick where the next char is not one of the mentioned just pushes the backtick and the char separately.
 
-# `$`
+### `$`
 
 Swaps two elements by popping the top two elements then placing them back down in reverse order.
 
-# `%`
+### `%`
 
 Pops `b, a` and pushes `a % b`. The modulo operator should act like Python's, returning a number from 0 to `b` exclusive. The operator should also work on floats.
 
