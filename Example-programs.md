@@ -40,3 +40,7 @@ e.g. `5 -> 5 16 8 4 2 1`
     1P3
      h 
     5P7
+
+## FizzBuzz
+
+    P:`d)?;:3%zcQ"zziF"4Ro$P$:5%zcQ"zzuB"4Ro$P$$zq:nao
