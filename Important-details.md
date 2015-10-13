@@ -49,7 +49,6 @@ If a floating point number can be an integer, it should always be converted to a
 `R` is an instruction that pop n and repeats the next instruction n times, somewhat like Befunge-98's `k`. For example. Specific behaviour has yet to be defined for all instructions, but here are a few examples:
 
 * `R` with a value-pusher pushes the value n times, e.g. `4R0` pushes four zeroes)
-* `"'` are quotes which toggle string parsing. As such, `5R"H` should print `R5H`, but `4R"H` should print nothing
 * `123456783R` should add an additional `[1 2 3 4 26]` to the stack
 * `5R?` should simulate a behaviour like Python's `all`: 5 values are popped and if any are truthy, the next instruction is executed. `0R?` should always execute the next instruction.
 * Halt-and-print instructions should only print once, since the program's already halted after the first iteration.
