@@ -22,14 +22,14 @@ nth Fibonacci number:
 
 ## Collatz sequence
 
-    IT:NMz;P3*:2%qPt6,t
+    IT:NM:z;P3*:2%qPt6,t
 
 e.g. `5 -> 5 16 8 4 2 1`
 
 ## Nth pair of twin primes
 
-    1ITzv$::SP$2+SP*3Q{M$P$t
-    MNPh>~:
+    1IT:zv$::SP$2+SP*3Q{M$P$t
+    :MNPh>~
 
 ## Primes under 1000
 
