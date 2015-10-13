@@ -12,7 +12,7 @@ A trampoline that skips the next instruction. Note that `S` instructions are tre
 
 Toggles string parsing. Parsing continues until the same quote char is met again. The quote chars themselves are not pushed.
 
-`\`` (backtick) is an escape character that can be used to escape `\`` itself, `n` (pushing LF ASCII 10), `r` (pushing CR ASCII 13) and the quote char itself. A use of backtick where the next char is not one of the mentioned just pushes the backtick and the char separately.
+`` ` `` (backtick) is an escape character that can be used to escape `` ` `` itself, `n` (pushing LF ASCII 10), `r` (pushing CR ASCII 13) and the quote char itself. A use of backtick where the next char is not one of the mentioned just pushes the backtick and the char separately.
 
 ### $
 
@@ -21,4 +21,3 @@ Swaps two elements by popping the top two elements then placing them back down i
 ### %
 
 Pops `b, a` and pushes `a % b`. The modulo operator should act like Python's, returning a number from 0 to `b` exclusive. The operator should also work on floats.
-
