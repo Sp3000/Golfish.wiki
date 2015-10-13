@@ -1,4 +1,4 @@
 * Backticks escape chars in string parsing
 * `@` rotates in the opposite direction, moving the third element down to the top.
-* `[` and `]` will operate differently, with the memory model now being a tape of stacks
+* `[` and `]` operate differently, with the memory model now being a tape of stacks
 * `g` on a cell that was a space in the original code pushes 32, not 0
