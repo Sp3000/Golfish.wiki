@@ -2,6 +2,10 @@
 
     "!dlroW ,olleH"H
 
+## Quine
+
+    'r3d*H
+
 ## Fibonacci sequence
 
 Infinite stream:
