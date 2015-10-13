@@ -1,4 +1,4 @@
-For the most part, Gol><> preserves functionality from ><>, making it relatively simple to have code which works in both. Howeveer, there are a few differences:
+For the most part, Gol><> preserves functionality from ><>, making it relatively simple to have code which works in both. However, there are a few differences:
 
 * Backticks escape chars in string parsing
 * `@` rotates in the opposite direction, moving the third element down to the top.
