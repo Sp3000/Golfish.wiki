@@ -10,7 +10,7 @@
 
 Infinite stream:
 
-    01T:N:}+t
+    1:N:@+!
 
 nth Fibonacci number:
 
