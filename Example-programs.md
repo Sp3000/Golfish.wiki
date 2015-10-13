@@ -55,3 +55,10 @@ e.g. `5 -> 5 16 8 4 2 1`
     I1[:T:r:@:@@,+2,:{=Zth
 
 (adapted from ><> esolangs page)
+
+## Sorter
+
+    iEv:2gP$2p
+    Pt>0T:VC:2gRC:`}=3Q~rH
+
+The easiest way is to use a counting sort.
