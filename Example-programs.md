@@ -50,6 +50,8 @@ e.g. `5 -> 5 16 8 4 2 1`
     iE;:Sl:@Su=z5Q`a-1go
     ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ
 
-## Square root (adapted from ><> esolangs page)
+## Square root
 
     I1[:T:r:@:@@,+2,:{=Zth
+
+(adapted from ><> esolangs page)
