@@ -3,9 +3,9 @@
 
 For the purposes of skipping, instructions switched with `S` count as a single two-char instruction. For example,
 
-    !SD;
+    !SX;
 
-jumps past the `SD` straight into the `;`.
+jumps past the `SX` straight into the `;`.
 
 ## Popping from an empty stack
 
@@ -55,3 +55,13 @@ If a floating point number can be an integer, it should always be converted to a
 * Halt-and-print instructions should only print once, since the program's already halted after the first iteration.
 
 I'll put up detailed explanations for each later, but if any are ambiguous and you'd like to know more feel free to contact me.
+
+## D-debugging
+
+Unlike most instructions, `D` does not count towards conditionals and trampolines like `!` or `q`. This means that something like
+
+    !DDDDDDD2h
+
+would output 0 (after a lot of empty lists), since the 2 is skipped by the `!`.
+
+`D` should output as a space-separated list surrounded by `[]` brackets, followed by a newline.
