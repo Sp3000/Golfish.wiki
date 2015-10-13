@@ -3,3 +3,4 @@
 * `[` and `]` operate differently, with the memory model now being a tape of stacks
 * `g` on a cell that was a space in the original code pushes 32, not 0
 * Unicode strings are supported
+* Traversing through negative coordinates is perfectly okay.
