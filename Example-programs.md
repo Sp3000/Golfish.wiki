@@ -14,7 +14,7 @@ Infinite stream:
 
 nth Fibonacci number:
 
-    01IT:Nq~hM}:@+{t
+    10IT:zq~hM}:@+{t
 
 ## Printing the lowercase alphabet
 
