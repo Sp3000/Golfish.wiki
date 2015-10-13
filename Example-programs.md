@@ -52,4 +52,4 @@ e.g. `5 -> 5 16 8 4 2 1`
 
 ## Square root (adapted from ><> esolangs page)
 
-    I1[:T:r:@:@@,+2,:{=Zth;
+    I1[:T:r:@:@@,+2,:{=Zth
