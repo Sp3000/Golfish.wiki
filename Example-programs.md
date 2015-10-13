@@ -1,10 +1,6 @@
 ## Hello World
 
-    "Hello, World!
-
-## Quine
-
-    "`!P}H
+    "!dlroW ,olleH"H
 
 ## Fibonacci sequence
 
