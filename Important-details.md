@@ -32,6 +32,10 @@ results in the array
 
 Note that the `'` and `1` are not escaped, causing the backtick to be pushed as well.
 
-## Newlines
+## Memory model
+
+The memory model is a tape of stacks. `[]` can be used to navigate the tape, pop n then moving left/right on the tape, taking the top n elements with it.
+
+## Trailing newlines
 
 Output does **not** have a trailing newline by default.
