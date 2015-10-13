@@ -39,3 +39,7 @@ The memory model is a tape of stacks. `[]` can be used to navigate the tape, pop
 ## Trailing newlines
 
 Output does **not** have a trailing newline by default.
+
+## Float printing
+
+If a floating point number can be an integer, it should always be converted to an integer. As such, it should be impossible to get something like `1.0` as the output from `n`.
