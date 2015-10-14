@@ -62,3 +62,9 @@ e.g. `5 -> 5 16 8 4 2 1`
     Pt>0T:VC:2gRC:`}=3Q~rH
 
 The easiest way is to use a counting sort.
+
+## [JARVIS](http://codegolf.stackexchange.com/q/60718/21487)
+
+    I:N:a(?;T:a(m1J:a%$aS,t
+    1T&lZv :?vP&+t
+    .!00&<t*&<>
