@@ -108,7 +108,7 @@ The easiest way is to use a counting sort.
 ## Standard deviation
 
     SI
-    C>lVxl0$F}:{+$}
+    C>lVxl0$F$:}+
     -mFxmV,x<C}*:
     Xh\xR+x,12,
 
