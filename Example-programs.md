@@ -8,6 +8,21 @@
 
     'r3d*H
 
+## Print 1 to N (for loop)
+
+    IFLPNC
+     ;
+
+## Print N to 1 (while loop)
+
+    IW:NMC
+     ;
+
+## Doubling function
+
+    5m1GN 6m1GN 7m1GN ;
+    2*B
+
 ## Fibonacci sequence
 
 Infinite stream:
