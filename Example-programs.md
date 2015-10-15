@@ -18,10 +18,19 @@
     IW:NMC
      ;
 
-## Print 1 to 10 (while loop without C)
+## Loops without C
 
-    :a(W~P:N
+While loop:
+
+    :a(W~:NP
        ;
+
+For loop:
+
+    aFLN
+     ;
+
+Both programs print 0 to 9.
 
 ## Doubling function
 
