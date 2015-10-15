@@ -18,7 +18,7 @@ nth Fibonacci number:
 
 ## Printing the lowercase alphabet
 
-    `aT:o:`Z=?;Pt
+    `aT:o:`z=?;Pt
 
 ## Collatz sequence
 
