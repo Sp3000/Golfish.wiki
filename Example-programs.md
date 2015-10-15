@@ -58,6 +58,11 @@ Alternatively, using a for loop:
     a3X\;
     SLF/CNLqP
 
+## Factorisation
+
+    2IMWP2K$%zW~{:N:},2K$%zC
+       ;CM}P{~<
+
 ## [Reading code in 8 ways to output 8 numbers](https://codegolf.stackexchange.com/questions/46932/reading-code-in-8-ways-to-output-8-numbers)
 
     1P3
