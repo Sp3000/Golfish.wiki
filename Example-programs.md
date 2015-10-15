@@ -104,3 +104,12 @@ The easiest way is to use a counting sort.
     I:N:a(?;T:a(m1J:a%$aS,t
     1T&lZv :?vP&+t
     .!00&<t*&<>
+
+## Standard deviation
+
+    SI
+    C>lVxl0$F}:{+$}
+    -mFxmV,x<C}*:
+    Xh\xR+x,12,
+
+Uses the `1/N` definition. Input as a list of numbers.
