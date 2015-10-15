@@ -18,6 +18,11 @@
     IW:NMC
      ;
 
+## Print 1 to 10 (while loop without C)
+
+    :a(W~P:N
+       ;
+
 ## Doubling function
 
     5m1GN 6m1GN 7m1GN ;
