@@ -1,4 +1,4 @@
-(Note: Probably outdated by now. Check unittests.py for definitely up-to-date examples)
+(Some examples may be outdated. Check unittests.py for definitely up-to-date examples)
 
 ## Hello World
 
@@ -18,6 +18,12 @@ nth Fibonacci number:
 
     10IT:zq~hM}:@+{t
 
+nth Fibonacci number using the recursive definition:
+
+    Im1Gh
+    :3(?vM:Mm1G$m1G+B
+     B1~<
+
 ## Printing the lowercase alphabet
 
     `aT:o:`z=?;Pt
@@ -28,14 +34,14 @@ nth Fibonacci number:
 
 e.g. `5 -> 5 16 8 4 2 1`
 
-## Nth pair of twin primes
-
-    1IT:Zv$::SP$2+SP*3Q{M$P$t
-    :MNPh>~
-
 ## Primes under 1000
 
     P:a3X)?;:SPq:N
+
+Alternatively, using a for loop:
+
+    a3X\;
+    SLF/CNLqP
 
 ## [Reading code in 8 ways to output 8 numbers](https://codegolf.stackexchange.com/questions/46932/reading-code-in-8-ways-to-output-8-numbers)
 
