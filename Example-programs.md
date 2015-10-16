@@ -77,8 +77,9 @@ e.g. `5 -> 5 16 8 4 2 1`
 
 Alternatively, using a for loop:
 
-    a3X\;
-    SLF/CNLqP
+    a3X\
+    SLF<NLqP
+      ;
 
 ## Factorisation
 
