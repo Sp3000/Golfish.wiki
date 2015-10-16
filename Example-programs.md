@@ -104,7 +104,7 @@ Alternatively, using a for loop:
 ## Sorter
 
     iEv:2gP$2p
-    Pt>0T:VC:2gRC:`}=3Q~rH
+    Pt>0TVC:2gRC:`}=3Q~rH
 
 The easiest way is to use a counting sort.
 
