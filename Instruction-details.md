@@ -1,5 +1,7 @@
 I wanted to have a solid, language-agnostic spec so that the language can be implemented as unambiguously as possible. If there are any ambiguities, please contact me/post an issue.
 
+## Movement
+
 ### [space]
 
 Space is a no-op, so the IP will continue in the direction it was going. Unlike ><>, performing `g` on a cell that was originally a space in the code should push 32, not 0.
@@ -12,6 +14,11 @@ Space is a no-op, so the IP will continue in the direction it was going. Unlike 
 
 ### &#35;
 
+`#` is a 4-way mirror that reflects the IP's current direction. For example, if the IP is moving right, it will be reflected to move left. If the IP is moving upwards, it will be reflected to move downwards.
+
+`R#` pops `n` and does the appropriate reflections `n` times on the IP. As such, an even `n` merely reflects an even number of times, leaving the IP unchanged. This allows `R#` to act as a sort of diode.
+
+## Other
 
 ### !
 
