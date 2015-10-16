@@ -1,5 +1,3 @@
-(Some examples may be outdated. Check unittests.py for definitely up-to-date examples)
-
 ## Hello World
 
     "!dlroW ,olleH"H
