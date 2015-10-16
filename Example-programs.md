@@ -32,7 +32,7 @@ Both programs print 0 to 9.
 
 ## Doubling function
 
-    5m1GN 6m1GN 7m1GN ;
+    5m1AdN 6dN 7dN ;
     2*B
 
 ## Fibonacci sequence
