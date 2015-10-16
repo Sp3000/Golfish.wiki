@@ -1,8 +1,17 @@
 I wanted to have a solid, language-agnostic spec so that the language can be implemented as unambiguously as possible. If there are any ambiguities, please contact me/post an issue.
 
-### <space>
+### [space]
 
 Space is a no-op, so the IP will continue in the direction it was going. Unlike ><>, performing `g` on a cell that was originally a space in the code should push 32, not 0.
+
+`R[space]` has no effect, aside from popping a single element.
+
+### <^>v
+
+`<^>v` set the IP's direction to left, up, right or down respectively. `R` with an arrow has the same effect, plus the popping a single element.
+
+### &#35;
+
 
 ### !
 
