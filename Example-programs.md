@@ -51,6 +51,16 @@ nth Fibonacci number using the recursive definition:
     :3(?vM:Mm1G$m1G+B
      B1~<
 
+## Factorial
+
+    1I\h
+    P*>FL
+
+Alternatively, using recursion:
+
+    Im1Gh
+    :1(3Q~1B:Mm1G*B
+
 ## Printing the lowercase alphabet
 
     `aT:o:`z=?;Pt
