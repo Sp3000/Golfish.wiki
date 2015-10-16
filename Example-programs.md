@@ -47,8 +47,8 @@ nth Fibonacci number:
 
 nth Fibonacci number using the recursive definition:
 
-    Im1Gh
-    :3(?vM:Mm1G$m1G+B
+    Im1AFh
+    :3(?vM:MF$F+B
      B1~<
 
 ## Factorial
@@ -58,8 +58,8 @@ nth Fibonacci number using the recursive definition:
 
 Alternatively, using recursion:
 
-    Im1Gh
-    :1(3Q~1B:Mm1G*B
+    Im1AFh
+    :1(3Q~1B:MF*B
 
 ## Printing the lowercase alphabet
 
