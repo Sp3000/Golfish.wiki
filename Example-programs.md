@@ -32,7 +32,7 @@ Both programs print 0 to 9.
 
 ## Doubling function
 
-    5m1AdN 6dN 7dN ;
+    5m1AddN 6dN 7dN ;
     2*B
 
 ## Fibonacci sequence
@@ -47,7 +47,7 @@ nth Fibonacci number:
 
 nth Fibonacci number using the recursive definition:
 
-    Im1AFh
+    Im1AFFh
     :3(?vM:MF$F+B
      B1~<
 
@@ -58,7 +58,7 @@ nth Fibonacci number using the recursive definition:
 
 Alternatively, using recursion:
 
-    Im1AFh
+    Im1AFFh
     :1(3Q~1B:MF*B
 
 ## Printing the lowercase alphabet
