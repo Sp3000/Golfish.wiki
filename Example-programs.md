@@ -53,6 +53,10 @@ nth Fibonacci number using the recursive definition:
 
 ## Factorial
 
+    1IRllMR*h
+
+Using F:
+
     1I\h
     P*>FL
 
