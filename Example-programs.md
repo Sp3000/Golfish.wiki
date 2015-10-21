@@ -16,6 +16,11 @@
     IW:NMC
      ;
 
+## Print N to 6 (while cond loop)
+
+    Iw:5)W:NMC
+         ;
+
 ## Loops without C
 
 While loop:
