@@ -131,3 +131,9 @@ The easiest way is to use a counting sort.
     \xR+x,12,Xh
 
 Uses the `1/N` definition. Input as a list of numbers.
+
+## [FEN string score](https://codegolf.stackexchange.com/questions/61510/evaluating-the-score-based-from-a-chess-fen-string)
+
+    "QRBNP"\
+    F595331/Cp3&*m&lSp3K2{
+    >iEh3g+
