@@ -137,3 +137,9 @@ Uses the `1/N` definition. Input as a list of numbers.
     "QRBNP"\
     F595331/Cp3&*m&lSp3K2{
     >iEh3g+
+
+## Dropsort
+
+    I:N\!
+    2IS/!~q)K
+     ;
