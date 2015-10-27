@@ -65,3 +65,16 @@ Unlike most instructions, `D` does not count towards conditionals and trampoline
 would output 0 (after a lot of empty lists), since the 2 is skipped by the `!`.
 
 `D` should output as a space-separated list surrounded by `[]` brackets, followed by a newline.
+
+## While loops
+
+    w <cond> W <body> C
+
+is a while-condition loop which pops the top of the stack at the `W`. If the top is zero, the IP moves downwards from the `W`. `C` continues the loop, making the IP jump back to just before the `w`, so that the condition can be checked again. There's also `B`, which breaks out of the loop, moving the IP to the `W` moving downwards.
+
+`wWC` loops can be nested. They can also simulate simple while loops relatively easily, e.g.
+
+    wWC         A while loop which pops the top and stops if it's zero
+    w:WC        A while loop which peeks the top and stops if it's zero
+
+If no matching `w` is specified, `W <body> C` acts just like a `w:WC` loop by default. Note, however, that this type of loop doesn't nest in the condition part of a while-condition loop, as `w(WC)WC` gets interpreted as `(wWC)WC` instead.
