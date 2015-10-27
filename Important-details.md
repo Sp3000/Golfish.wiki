@@ -1,6 +1,6 @@
 # Important details
 
-Here are the most important notes for Gol><> before I write a full spec for the language.
+Here are the most important notes for Gol><> before I write a full spec for the language. Up-to-date as of 0.3.11.
 
 ## Skipping S-instructions
 
@@ -37,15 +37,22 @@ Note that the `'` and `1` are not escaped, causing the backtick to be pushed as 
 
 ## Memory model
 
-The memory model is a tape of stacks. `[]` can be used to navigate the tape, pop n then moving left/right on the tape, taking the top n elements with it.
+Gol><> has a large variety of memory source:
+
+   * There is a main stack which most operators act on
+   * `g/p` get and put from the codebox respectively
+   * `V<char>` pops an element and saves it to variable name `<char>`
+   * `&` pops and saves to register the first time and pushes from register the second time
+
+There are also plans for additional stacks in the future.   
 
 ## Trailing newlines
 
-Output does **not** have a trailing newline by default.
+Output does **not** have a trailing newline by default. However, instructions like `N` output with a trailing newline.
 
 ## Float printing
 
-If a floating point number can be an integer, it should always be converted to an integer. As such, it should be impossible to get something like `1.0` as the output from `n`.
+If a floating point number can be an integer, it should always be converted to an integer. As such, it should be impossible to get something like `1.0` as the output from `n`. However, `Sn` can output with trailing decimal places.
 
 ## R-repeat
 
