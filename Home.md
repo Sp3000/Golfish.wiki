@@ -3,9 +3,10 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
-## Coming in 0.3.11
+## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
-* A fix for the ambiguous grammar formed by `wWC` and `WC` loops (hopefully)
+* `wWC` is now nestable. Since `w(WC)WC` is not possible as it is interpreted as `(wWC)WC`, use `w:WC` in the condition instead.
+* `SD` for divmod.
 
 ## Changes in 0.3.10
 
