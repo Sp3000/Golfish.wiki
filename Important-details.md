@@ -89,7 +89,7 @@ is a while-condition loop which pops the top of the stack at the `W`. If the top
 
 If no matching `w` is specified, `W <body> C` acts just like a `w:WC` loop by default. Note, however, that this type of loop doesn't nest in the condition part of a while-condition loop, as `w(WC)WC` gets interpreted as `(wWC)WC` instead.
 
-Note that `C` is not actually necessary if the loop manages to make its way back to the `w/W`.
+Note that `C` is not actually necessary if the loop manages to make its way back to the `W`.
 
 ## E for EOF check
 
