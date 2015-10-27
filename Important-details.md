@@ -82,6 +82,8 @@ would output 0 (after a lot of empty lists), since the 2 is skipped by the `!`.
 
 is a while-condition loop which pops the top of the stack at the `W`. If the top is zero, the IP moves downwards from the `W`. `C` continues the loop, making the IP jump back to just before the `w`, so that the condition can be checked again. There's also `B`, which breaks out of the loop, moving the IP to the `W` moving downwards.
 
+Note that `C` is not actually necessary if the loop manages to make its way back to the `W`, where the condition is checked.
+
 `wWC` loops can be nested. They can also simulate simple while loops relatively easily, e.g.
 
     wWC         A while loop which pops the top and stops if it's zero
