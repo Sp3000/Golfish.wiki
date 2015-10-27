@@ -8,6 +8,7 @@ Welcome to the Gol><> wiki!
 * `wWC` is now nestable. Since `w(WC)WC` is not possible as it is interpreted as `(wWC)WC`, use `w:WC` in the condition instead.
 * `SD` for divmod.
 * `E` changed to check whether the last input read lead to EOF and popping, rather than checking the top of the stack.
+* Trig functions now bundled into `ST`.
 
 ## Changes in 0.3.10
 
