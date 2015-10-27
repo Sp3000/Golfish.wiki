@@ -1,4 +1,7 @@
 # Important details
+
+Here are the most important notes for Gol><> before I write a full spec for the language.
+
 ## Skipping S-instructions
 
 For the purposes of skipping, instructions switched with `S` count as a single two-char instruction. For example,
@@ -78,3 +81,7 @@ is a while-condition loop which pops the top of the stack at the `W`. If the top
     w:WC        A while loop which peeks the top and stops if it's zero
 
 If no matching `w` is specified, `W <body> C` acts just like a `w:WC` loop by default. Note, however, that this type of loop doesn't nest in the condition part of a while-condition loop, as `w(WC)WC` gets interpreted as `(wWC)WC` instead.
+
+## E for EOF check
+
+If any of input operator hits EOF, an EOF flag is set in the interpreter. This flag can be checked for with `E`. The top of the stack is irrelevant, but will be popped when the `E` instruction is used.
