@@ -75,7 +75,7 @@ Pushes chars one at a time until the next closing `"` or `'` respectively (the I
 
 `` ` `` (backtick) is an escape character that can be used to escape `` ` `` itself, `n` (pushing LF ASCII 10), `r` (pushing CR ASCII 13) and the quote char itself. A use of backtick where the next char is not one of the mentioned just pushes the backtick and the char separately.
 
-Although the functionality of `"` and `'` is the same as that of ><>'s "toggle string parsing", the extra distinction means that `R"` and `R'` pop `n` and push the next set of chars `n` times (e.g. `5R"na"` pushes `"nananananana"). `0R"` is special cased to not push anything, while still moving the IP along.
+Although the functionality of `"` and `'` is the same as that of ><>'s "toggle string parsing", the extra distinction means that `R"` and `R'` pop `n` and push the next set of chars `n` times (e.g. `5R"na"` pushes `"nananananana"`). `0R"` is special cased to not push anything, while still moving the IP along.
 
 ## Other
 
