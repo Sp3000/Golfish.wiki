@@ -23,6 +23,7 @@ Use of `R[space]` is discouraged, since it merely pops a single element in addit
 `/` and `\` are mirrors which reflect the IP's current direction, via the following table
 
     Incoming direction        After /         After \
+    ---------------------------------------------------
            >                     ^               v
            v                     <               >
            ^                     >               <
@@ -54,13 +55,29 @@ A trampoline that adds 1 to the interpreter's "skip counter", which indicates th
 
 Although `!` is functionally the same as skipping the next instruction, like ><>, the reason for introducing a skip counter is to allow for the use of `R!`, which pops `n` and skips the next `n` instructions.
 
-## Other
+### ?
+
+### E
+
+### J
+
+### q
+
+### Q
+
+### Z
+
+## Value pushing
 
 ### "'
 
-Toggles string parsing. Parsing continues until the same quote char is met again. The quote chars themselves are not pushed.
+Pushes chars one at a time until the next closing `"` or `'` respectively (the IP actually moves as part of this instruction). The quote chars themselves are not pushed.
 
 `` ` `` (backtick) is an escape character that can be used to escape `` ` `` itself, `n` (pushing LF ASCII 10), `r` (pushing CR ASCII 13) and the quote char itself. A use of backtick where the next char is not one of the mentioned just pushes the backtick and the char separately.
+
+Although the functionality of `"` and `'` is the same as that of ><>'s "toggle string parsing", the extra distinction means that `R"` and `R'` pop `n` and push the next set of chars `n` times (e.g. `5R"na"` pushes `"nananananana"). `0R"` is special cased to not push anything, while still moving the IP along.
+
+## Other
 
 ### $
 
