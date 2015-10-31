@@ -6,7 +6,7 @@ I wanted to have a solid, language-agnostic spec so that the language can be imp
 
 Space is a no-op, so the IP will continue in the direction it was going. Unlike ><>, performing `g` on a cell that was originally a space in the code should push 32, not 0.
 
-`R[space]` has no effect, aside from popping a single element.
+Use of `R[space]` is discouraged, since it merely pops a single element in addition to acting like `[space]`.
 
 ### <^>v
 
@@ -16,11 +16,45 @@ Space is a no-op, so the IP will continue in the direction it was going. Unlike 
 
 `#` is a 4-way mirror that reflects the IP's current direction. For example, if the IP is moving right, it will be reflected to move left. If the IP is moving upwards, it will be reflected to move downwards.
 
-## Other
+`R#` behaviour has yet to be finalised.
+
+### /\
+
+`/` and `\` are mirrors which reflect the IP's current direction, via the following table
+
+    Incoming direction        After /         After \
+           >                     ^               v
+           v                     <               >
+           ^                     >               <
+           <                     v               ^
+
+`R/` and `R\` behaviour have yet to be finalised.
+
+### .
+
+`.` pops two coordinates, `y` then `x`, and teleports the IP to `(x, y)`. The IP continues moving in the same direction after the jump.
+
+### Tt
+
+`T` sets a teleport pad, which saves the current position and direction as a bookmark. `t` teleports to the last teleport pad saved, or `(-1, 0)` moving right if no pad has been set yet.
+
+Use of `RT` and `Rt` are discouraged, since they merely pop a single element in addition to acting like a normal `T/t`.
+
+### x
+
+`x` sets the IP's direction to any of the four possible choices, with uniform distribution.
+
+Use of `Rx` is discouraged, since it merely pops a single element in addition to acting like `x`.
+
+## Control flow
 
 ### !
 
-A trampoline that skips the next instruction. Note that `S` instructions are treated as a single instruction, so this made lead to skipping two chars.
+A trampoline that adds 1 to the interpreter's "skip counter", which indicates the number of instructions to skip. Note that `S` instructions are treated as a single instruction, so a single `!` may lead to skipping two chars in the codebox.
+
+Although `!` is functionally the same as skipping the next instruction, like ><>, the reason for introducing a skip counter is to allow for the use of `R!`, which pops `n` and skips the next `n` instructions.
+
+## Other
 
 ### "'
 
@@ -34,4 +68,4 @@ Swaps two elements by popping the top two elements then placing them back down i
 
 ### %
 
-Pops `b, a` and pushes `a % b`. The modulo operator should act like Python's, returning a number from 0 to `b` exclusive. The operator should also work on floats.
+Pops `b, a` and pushes `a % b`. The modulo operator should always return a number from 0 to `b-1` inclusive, and never return a negative number. The operator should also work on floats, e.g. `3.3 % 0.4` should yield `0.1` (or a close floating point representation).
