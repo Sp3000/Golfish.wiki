@@ -3,6 +3,9 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
+## Upcoming in 0.3.12
+* `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
+
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
 * `wWC` is now nestable. Since `w(WC)WC` is not possible as it is interpreted as `(wWC)WC`, use `w:WC` in the condition instead.
