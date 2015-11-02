@@ -8,3 +8,4 @@
 * Sort-by operator
 * `R` chaining - not necessarily useful, but the behaviour should be fixed for consistency.
 * Libraries, e.g. time
+   * Time: `[push sec, push min, push hr, push day, push week, push mon, push yr, push seconds since epoch as float (time.time), sleep, start timer, current timer]`
