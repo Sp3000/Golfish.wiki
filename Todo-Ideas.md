@@ -4,7 +4,7 @@
    * `T` - how to make `T` nestable
    * `s` - surely there's a better way
 
-* Stack tape
+* Stack tape/Argument stack?
 * Sort-by operator
-* Argument stack?
 * `R` chaining - not necessarily useful, but the behaviour should be fixed for consistency.
+* Libraries, e.g. time
