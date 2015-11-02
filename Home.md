@@ -5,7 +5,7 @@ Welcome to the Gol><> wiki!
 # News/Updates
 ## Upcoming in 0.3.12
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
-* `k` on an empty stack pushes 0 for all values of `n`
+* `k` on an empty stack pushes 0 for all index values
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
