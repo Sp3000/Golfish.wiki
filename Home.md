@@ -7,6 +7,7 @@ Welcome to the Gol><> wiki!
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
+* Loop behaviour has now changed, with `W` and `F` continuing until they find a `C` not in a string once the loop is over.
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
