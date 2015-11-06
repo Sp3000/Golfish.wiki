@@ -7,7 +7,7 @@ Welcome to the Gol><> wiki!
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
-* Loop behaviour has now changed, with `W` and `F` continuing until they find a `C` not in a string once the loop is over.
+* Loop behaviour has now changed, with `W` and `F` continuing until they find a `|` not in a string once the loop is over. `|` itself acts exactly like `C`.
 * Flag parsing in the Python interpreter is now done using `argparse`, as it should be.
 * Added `]` to move an element to the closure stack, to be pushed every iteration for the next function/loop.
 * `A` for function alias only pops a y value instead of both x,y coordinates.
