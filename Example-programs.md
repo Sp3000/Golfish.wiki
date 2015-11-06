@@ -1,3 +1,5 @@
+(Programs using `C` or `W` are currently outdated)
+
 ## Hello World
 
     "!dlroW ,olleH"H
