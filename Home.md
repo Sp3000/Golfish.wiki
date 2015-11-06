@@ -11,6 +11,7 @@ Welcome to the Gol><> wiki!
 * Flag parsing in the Python interpreter is now done using `argparse`, as it should be.
 * Added `]` to move an element to the closure stack, to be pushed every iteration for the next function/loop.
 * `A` for function alias only pops a y value instead of both x,y coordinates.
+* `L` can be used in while loops as well, and even outside of loops where it pushes the number of iterations of the last loop executed.
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
