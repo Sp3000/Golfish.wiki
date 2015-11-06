@@ -8,6 +8,7 @@ Welcome to the Gol><> wiki!
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
 * Loop behaviour has now changed, with `W` and `F` continuing until they find a `C` not in a string once the loop is over.
+* Flag parsing in the Python interpreter is now done using `argparse`, as it should be.
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
