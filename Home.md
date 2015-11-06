@@ -9,6 +9,8 @@ Welcome to the Gol><> wiki!
 * `SD` pushes div first, then modulo on top
 * Loop behaviour has now changed, with `W` and `F` continuing until they find a `C` not in a string once the loop is over.
 * Flag parsing in the Python interpreter is now done using `argparse`, as it should be.
+* Added `]` to move an element to the closure stack, to be pushed every iteration for the next function/loop.
+* `A` for function alias only pops a y value instead of both x,y coordinates.
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
