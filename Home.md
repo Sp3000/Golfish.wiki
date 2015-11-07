@@ -15,6 +15,7 @@ Welcome to the Gol><> wiki!
 * `SI` has been removed, use `IEv` instead.
 * `SE` has been added to push 1 if the last input lead to EOF, else 0
 * Introduced `[ ] y u S]` for the stack tape, formally
+* `atan2` has been moved to the back of the `ST` list
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
