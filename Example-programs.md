@@ -1,4 +1,4 @@
-(Programs using `C` or `W` are currently outdated)
+(Examples being updated for 0.4.0)
 
 ## Hello World
 
@@ -10,36 +10,19 @@
 
 ## Print 1 to N (for loop)
 
-    IFLPNC
-     ;
+    IFLPN|;
 
 ## Print N to 1 (while loop)
 
-    IW:NMC
-     ;
+    IW:NM|;
 
 ## Print N to 6 (while cond loop)
 
-    Iw:5)W:NMC
-         ;
-
-## Loops without C
-
-While loop:
-
-    :a(W~:NP
-       ;
-
-For loop:
-
-    aFLN
-     ;
-
-Both programs print 0 to 9.
+    Iw:5)W:NM|;
 
 ## Doubling function
 
-    5m1AddN 6dN 7dN ;
+    1Ad 5dN 6dN 7dN ;
     2*B
 
 ## Fibonacci sequence
@@ -54,7 +37,7 @@ nth Fibonacci number:
 
 nth Fibonacci number using the recursive definition:
 
-    Im1AFFh
+    1AFIFh
     :3(?vM:MF$F+B
      B1~<
 
