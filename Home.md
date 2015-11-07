@@ -3,7 +3,7 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
-## Upcoming in 0.3.12
+## Upcoming in 0.4.0
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
@@ -12,6 +12,8 @@ Welcome to the Gol><> wiki!
 * Added `]` to move an element to the closure stack, to be pushed every iteration for the next function/loop.
 * `A` for function alias only pops a y value instead of both x,y coordinates.
 * `L` can be used in while loops as well, and even outside of loops where it pushes the number of iterations of the last loop executed.
+* `SI` has been removed, use `IEv` instead.
+* `SE` has been added to replace the top element with the interpreter's EOF flag (i.e. 1 if `E` would execute, 0 otherwise)
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
