@@ -14,6 +14,7 @@ Welcome to the Gol><> wiki!
 * `L` can be used in while loops as well, and even outside of loops where it pushes the number of iterations of the last loop executed.
 * `SI` has been removed, use `IEv` instead.
 * `SE` has been added to push 1 if the last input lead to EOF, else 0
+* Introduced `[ ] y u S]` for the stack tape, formally
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
