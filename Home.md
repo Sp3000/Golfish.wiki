@@ -8,6 +8,7 @@ Welcome to the Gol><> wiki!
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
 * Loop behaviour has now changed, with `W` and `F` continuing until they find a `|` not in a string once the loop is over. `|` itself acts exactly like `C`.
+* `Q` has similarly changed to not needing to pop the number of chars to skip, instead the end is marked with `|` also. Use `J` for conditional jumping.
 * Flag parsing in the Python interpreter is now done using `argparse`, as it should be.
 * Added `]` to move an element to the closure stack, to be pushed every iteration for the next function/loop.
 * `A` for function alias only pops a y value instead of both x,y coordinates.
