@@ -13,7 +13,7 @@ Welcome to the Gol><> wiki!
 * `A` for function alias only pops a y value instead of both x,y coordinates.
 * `L` can be used in while loops as well, and even outside of loops where it pushes the number of iterations of the last loop executed.
 * `SI` has been removed, use `IEv` instead.
-* `SE` has been added to replace the top element with the interpreter's EOF flag (i.e. 1 if `E` would execute, 0 otherwise)
+* `SE` has been added to push 1 if the last input lead to EOF, else 0
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
