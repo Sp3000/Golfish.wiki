@@ -17,7 +17,7 @@ Welcome to the Gol><> wiki!
 * `SE` has been added to push 1 if the last input lead to EOF, else 0
 * Introduced `[ ] y u S]` for the stack tape, formally
 * `atan2` has been moved to the back of the `ST` list
-* `D` now outputs to STDOUT, as a CJam-style list (i.e. space-separated surrounded by `[]`).
+* `D` now outputs to STDOUT
 
 ## Changes in 0.3.11
 * Bitwise operators `S&`, `S|`, `S^`
