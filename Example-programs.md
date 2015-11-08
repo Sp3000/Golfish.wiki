@@ -111,6 +111,4 @@ Programs below this line have not yet been updated.
 
 ## [JARVIS](http://codegolf.stackexchange.com/q/60718/21487)
 
-    I:N:a(?;T:a(m1J:a%$aS,t
-    1T&lZv :?vP&+t
-    .!00&<t*&<>
+    I:Nw:9)WWaSD$|PlMF$:q*C+P|:N|;
