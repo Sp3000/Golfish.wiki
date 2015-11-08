@@ -1,5 +1,3 @@
-(Examples being updated for 0.4.0)
-
 ## Hello World
 
     "!dlroW ,olleH"H
@@ -104,10 +102,6 @@ The easiest way is to use a counting sort.
     IE!tlS]l&lR+&,[jlF-:*}|l&lR+&,12,Xh
 
 Uses the `1/N` definition. Input as a list of numbers.
-
----
-
-Programs below this line have not yet been updated.
 
 ## [JARVIS](http://codegolf.stackexchange.com/q/60718/21487)
 
