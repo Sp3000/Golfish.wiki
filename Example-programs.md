@@ -31,14 +31,14 @@ Infinite stream:
 
     1:N:@+!
 
-nth Fibonacci number:
+nth Fibonacci number (input 0 gives 0):
 
     10IT:zq~hM}:@+{t
 
-nth Fibonacci number using the recursive definition:
+nth Fibonacci number using the recursive definition (input 0 gives 1):
 
     1AFIFh
-    :3(?vM:MF$F+B
+    :2(?vM:MF$F+B
      B1~<
 
 ## Factorial
@@ -47,48 +47,40 @@ nth Fibonacci number using the recursive definition:
 
 Using F:
 
-    1I\h
-    P*>FL
+    1IFLP*|h
 
 Alternatively, using recursion:
 
-    Im1AFFh
-    :1(3Q~1B:MF*B
+    I1AFFh
+    :1(qPB:MF*B
 
 ## Printing the lowercase alphabet
 
     `aT:o:`z=?;Pt
 
+Alternatively, with a for loop:
+
+    asFL`a+o|;
+
 ## Collatz sequence
 
-    IT:NM:Z;P3*:2%qPt6,t
+    Iw:MW:N3*:2%qPC6,|h
 
-e.g. `5 -> 5 16 8 4 2 1`
+e.g. `5 -> 5 16 8 4 2 1` (with newlines instead of spaces)
 
 ## Primes under 1000
 
-    P:a3X)?;:SPq:N
+    a3XFLSPqLN|;
 
-Alternatively, using a for loop:
+## Factorise N
 
-    a3X\
-    SLF<NLqP
-      ;
-
-## Factorisation
-
-    2IMWP2K$%zW~{:N:},2K$%zC
-       ;CM}P{~<
-
-## [Reading code in 8 ways to output 8 numbers](https://codegolf.stackexchange.com/questions/46932/reading-code-in-8-ways-to-output-8-numbers)
-
-    1P3
-     h 
-    5P7
+    I2wmkMW2K%qPC:N:},{|;
 
 ## FizzBuzz
 
-    P:`d)?;:3%zcQ"zziF"4Ro$P$:5%zcQ"zzuB"4Ro$P$$zq:nao
+    `e2RFL3%zQS"Fizz"P|L5%zQS"Buzz"P|Q~aoC|LN|;
+
+----
 
 ## [Small caps converter](https://codegolf.stackexchange.com/questions/60443/s%E1%B4%8D%E1%B4%80%CA%9F%CA%9F-c%E1%B4%80%E1%B4%98%EA%9C%B1-c%E1%B4%8F%C9%B4%E1%B4%A0%E1%B4%87%CA%80%E1%B4%9B%E1%B4%87%CA%80)
 
