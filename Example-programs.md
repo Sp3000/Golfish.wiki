@@ -38,8 +38,7 @@ nth Fibonacci number (input 0 gives 0):
 nth Fibonacci number using the recursive definition (input 0 gives 1):
 
     1AFIFh
-    :2(?vM:MF$F+B
-     B1~<
+    :2(?BM:MF$F+B
 
 ## Factorial
 
