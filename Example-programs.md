@@ -95,6 +95,10 @@ The easiest way is to use a counting sort.
 
     "QRBNP"133595F{2K3pSl&m*&3p|TiEh3g+t
 
+## Dropsort
+
+    I:NTIE;2K)q~t!
+
 ---
 
 Programs below this line have not yet been updated.
@@ -113,9 +117,3 @@ Programs below this line have not yet been updated.
     \xR+x,12,Xh
 
 Uses the `1/N` definition. Input as a list of numbers.
-
-## Dropsort
-
-    I:N\!
-    2IS/!~q)K
-     ;
