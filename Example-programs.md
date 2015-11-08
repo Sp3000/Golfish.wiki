@@ -99,6 +99,12 @@ The easiest way is to use a counting sort.
 
     I:NTIE;2K)q~t!
 
+## Standard deviation
+
+    IE!tlS]l&lR+&,[jlF-:*}|l&lR+&,12,Xh
+
+Uses the `1/N` definition. Input as a list of numbers.
+
 ---
 
 Programs below this line have not yet been updated.
@@ -108,12 +114,3 @@ Programs below this line have not yet been updated.
     I:N:a(?;T:a(m1J:a%$aS,t
     1T&lZv :?vP&+t
     .!00&<t*&<>
-
-## Standard deviation
-
-    SI
-    C>lVx0$F$:}+
-    Fx~mV,x<C}*:-m
-    \xR+x,12,Xh
-
-Uses the `1/N` definition. Input as a list of numbers.
