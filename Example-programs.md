@@ -80,19 +80,21 @@ e.g. `5 -> 5 16 8 4 2 1` (with newlines instead of spaces)
 
     `e2RFL3%zQS"Fizz"P|L5%zQS"Buzz"P|Q~aoC|LN|;
 
-----
-
 ## [Small caps converter](https://codegolf.stackexchange.com/questions/60443/s%E1%B4%8D%E1%B4%80%CA%9F%CA%9F-c%E1%B4%80%E1%B4%98%EA%9C%B1-c%E1%B4%8F%C9%B4%E1%B4%A0%E1%B4%87%CA%80%E1%B4%9B%E1%B4%87%CA%80)
 
-    iE;:Sl:@Su=z5Q`a-1go
+    iE;:Sl:@Su=zQ`a-1g|o
     ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ
 
-## Sorter
+## Sorter for printable ASCII
 
     iEv:2gP$2p
-    Pt>0TVC:2gRC:`}=3Q~rH
+    rH>ff*FL2gRL|
 
 The easiest way is to use a counting sort.
+
+---
+
+Programs below this line have not yet been updated.
 
 ## [JARVIS](http://codegolf.stackexchange.com/q/60718/21487)
 
