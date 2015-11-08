@@ -91,6 +91,10 @@ e.g. `5 -> 5 16 8 4 2 1` (with newlines instead of spaces)
 
 The easiest way is to use a counting sort.
 
+## [FEN string score](https://codegolf.stackexchange.com/questions/61510/evaluating-the-score-based-from-a-chess-fen-string)
+
+    "QRBNP"133595F{2K3pSl&m*&3p|TiEh3g+t
+
 ---
 
 Programs below this line have not yet been updated.
@@ -109,12 +113,6 @@ Programs below this line have not yet been updated.
     \xR+x,12,Xh
 
 Uses the `1/N` definition. Input as a list of numbers.
-
-## [FEN string score](https://codegolf.stackexchange.com/questions/61510/evaluating-the-score-based-from-a-chess-fen-string)
-
-    "QRBNP"\
-    F595331/Cp3&*m&lSp3K2{
-    >iEh3g+
 
 ## Dropsort
 
