@@ -87,7 +87,7 @@ If any of input operator hits EOF, an EOF flag is set in the interpreter. This f
 
 ## j for closure stack
 
-Sometimes you want to use an element repeated every time in a loop/function. Gol><>'s closure stack is one way of doing this.
+Sometimes you want to use one or more elements repeatedly in each iteration of a loop/function. Gol><>'s closure stack is one way of doing this.
 
 For example,
 
