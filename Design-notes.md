@@ -12,19 +12,19 @@
 * Complex numbers?
 * Command line arguments?
 
-# Construct notes
+## Construct notes
 
 Here are some common constructs that can already be done in some way, but may/may not need builtins.
 
-## Max of 2 elements (+6)
+### Max of 2 elements (+6)
 
     2K(?$~
 
-## Map over stack (+4)
+### Map over stack (+4)
 
     lF (body) }|
 
-## Filter stack by condition (+7)
+### Filter stack by condition (+7)
 
     lF (cond) q}C~|
 
@@ -32,10 +32,10 @@ e.g. filter for primes:
 
     lF:SPq}C~|
 
-## Square root (+4)
+### Square root (+4)
 
     12,X
 
-## Random int from 0 to n-1 (+5)
+### Random int from 0 to n-1 (+5)
 
     Sx*S(
