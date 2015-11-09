@@ -2,6 +2,15 @@
 
 Here are the most important notes for Gol><> before I write a full spec for the language. Up-to-date as of 0.4.0.
 
+
+## Wrapping
+
+Like ><>, the instruction pointer wraps around the code (both horizontally and vertically), so something like
+
+    1n
+
+would print 1s forever.
+
 ## Skipping S-instructions
 
 For the purposes of skipping, instructions switched with `S` count as a single two-char instruction. For example,
