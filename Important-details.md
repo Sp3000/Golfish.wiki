@@ -1,6 +1,6 @@
 # Important details
 
-Here are the most important notes for Gol><> before I write a full spec for the language. Up-to-date as of 0.3.11.
+Here are the most important notes for Gol><> before I write a full spec for the language. Up-to-date as of 0.4.0.
 
 ## Skipping S-instructions
 
@@ -20,7 +20,7 @@ For example,
 
 outputs `-1`. This is because `M` pops `x` from the stack and pushes `x-1` — if the stack is empty, then 0 is popped and hence `-1` will be pushed.
 
-Similarly, `@` on an empty stack pushes three zeroes.
+Most operations operate by popping off the stack then pushing back values (exceptions include `{}r`). For example,  `@` on an empty stack pushes three zeroes, since `@` operates by popping the top 3 values then pushing them back in the right order. 
 
 ## Escaping in string parsing
 
@@ -37,14 +37,12 @@ Note that the `'` and `1` are not escaped, causing the backtick to be pushed as 
 
 ## Memory model
 
-Gol><> has a large variety of memory source:
+Gol><> has a large variety of memory sources:
 
-   * There is a main stack which most operators act on
+   * There is a main stack which most operators act on. This stack is actually on a tape of stacks, which you can move along with `y/u` (left/right respectively).
    * `g/p` get and put from the codebox respectively
    * `V<char>` pops an element and saves it to variable name `<char>`
-   * `&` pops and saves to register the first time and pushes from register the second time
-
-There are also plans for additional stacks in the future.   
+   * `&` pops and saves to register the first time and pushes from register the second time  
 
 ## Trailing newlines
 
@@ -56,40 +54,32 @@ If a floating point number can be an integer, it should always be converted to a
 
 ## R-repeat
 
-`R` is an instruction that pop n and repeats the next instruction n times, somewhat like Befunge-98's `k`. For example. Specific behaviour has yet to be defined for all instructions, but here are a few examples:
+`R` is an instruction that pop n and repeats the next instruction n times, somewhat like Befunge-98's `k`. Specific behaviour has yet to be defined for all instructions, but here are a few examples:
 
 * `R` with a value-pusher pushes the value n times, e.g. `4R0` pushes four zeroes).
-* `123456783R+` should add an additional `[1 2 3 4 26]` to the stack
+* `12345678 3R+` results in `[1 2 3 4 26]` on the stack, since the top 3 values are added.
 * `5R?` should simulate a behaviour like Python's `any`: 5 values are popped and if any are truthy, the next instruction is executed. `0R?` should always execute the next instruction.
 
-The key exception is pushing strings and escaped chars, which push n times, with the repeat only triggering at the end of the string/escape.
+Of particular note is that `R"` pushes the next string (top of stack) number of times, since it moves the IP along as part of the instruction, with the IP being reset after each push.`0R` is special cased as moving the IP without pushing anything, to simulate string multiplication. `R'` and `` R` `` work similarly.
 
-I'll put up detailed explanations for each later, but if any are ambiguous and you'd like to know more feel free to contact me.
+I'll put up detailed explanations for each later as I work them out.
 
 ## D-debugging
 
-Unlike most instructions, `D` does not count towards conditionals and trampolines like `!` or `q`. This means that something like
-
-    !DDDDDDD2h
-
-would output 0 (after a lot of empty lists), since the 2 is skipped by the `!`.
-
-`D` should output as a space-separated list surrounded by `[]` brackets, followed by a newline.
+`D` is very useful for debugging as it prints the current stack followed by a newline.
 
 ## While loops
 
-    w <cond> W <body> C
+    w <cond> W <body> |
 
-is a while-condition loop which pops the top of the stack at the `W`. If the top is zero, the IP moves downwards from the `W`. `C` continues the loop, making the IP jump back to just before the `w`, so that the condition can be checked again. There's also `B`, which breaks out of the loop, moving the IP to the `W` moving downwards.
+is a while-condition loop which pops the top of the stack at the `W`. `|` is an end marker, and is where the IP skips past if the top of the stack is 0.
 
-`wWC` loops can be nested. They can also simulate simple while loops relatively easily, e.g.
+`wW|` loops can be nested. They can also simulate simple while loops relatively easily, e.g.
 
-    wWC         A while loop which pops the top and stops if it's zero
-    w:WC        A while loop which peeks the top and stops if it's zero
+    wW|         A while loop which pops the top and stops if it's zero
+    w:W|        A while loop which peeks the top and stops if it's zero
 
-If no matching `w` is specified, `W <body> C` acts just like a `w:WC` loop by default. Note, however, that this type of loop doesn't nest in the condition part of a while-condition loop, as `w(WC)WC` gets interpreted as `(wWC)WC` instead.
-
-Note that `C` is not actually necessary if the loop manages to make its way back to the `W`.
+If no matching `w` is specified, `W <body> |` acts just like a `w:W|` loop by default. Note, however, that this type of loop doesn't nest in the condition part of a while-condition loop, as `w(W|)W|` gets interpreted as `(wW|)W|` instead.
 
 ## E for EOF check
 
