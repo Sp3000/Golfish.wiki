@@ -28,7 +28,7 @@ You can use backtick `` ` `` to escape a character when using `'` or `"`. The ch
 
     "`n`r`'`"```1"
 
-results in the array
+results in
 
     [10 13 96 39 34 96 96 49]
      \n \r  `  '  "  `  `  1
@@ -84,3 +84,20 @@ If no matching `w` is specified, `W <body> |` acts just like a `w:W|` loop by de
 ## E for EOF check
 
 If any of input operator hits EOF, an EOF flag is set in the interpreter. This flag can be checked for with `E`. The top of the stack is irrelevant, but will be popped when the `E` instruction is used.
+
+## j for closure stack
+
+Sometimes you want to use an element repeated every time in a loop/function. Gol><>'s closure stack is one way of doing this.
+
+For example,
+
+     IjaFL+N|;
+
+results in the numbers `n` to `n+9` inclusive, for an input integer `n`. The way it works is like so:
+
+     Ij            Read n and push n to the closure stack
+       F   |       For loop - this makes the for loop use the closure stack, pushing its
+                   elements every iteration. The closure stack is then emptied for the next loop
+        L          Push loop counter. For every iteration, the stack looks like [n L] here
+         +N        Add and output
+            ;      Terminate
