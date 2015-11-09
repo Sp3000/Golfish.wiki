@@ -16,10 +16,6 @@
 
 Here are some common constructs that can already be done in some way, but may/may not need builtins.
 
-### Max of 2 elements (+6)
-
-    2K(?$~
-
 ### Map over stack (+4)
 
     lF (body) }|
