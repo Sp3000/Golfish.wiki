@@ -135,3 +135,5 @@ For `W` and `F` loops, `L` pushes a loop counter to the stack, initially startin
     5FL3*|
 
 leaves the stack looking like `[0 3 6 9 12]`.
+
+When not in a loop, `L` pushes the loop counter for the last loop it exited from, i.e. the number of iterations of the last loop executed.
