@@ -41,8 +41,14 @@ Gol><> has a large variety of memory sources:
 
    * There is a main stack which most operators act on. This stack is actually on a tape of stacks, which you can move along with `y/u` (left/right respectively).
    * `g/p` get and put from the codebox respectively
-   * `V<char>` pops an element and saves it to variable name `<char>`
-   * `&` pops and saves to register the first time and pushes from register the second time  
+   * `V<char>` saves top element to variable name `<char>`
+   * `&` pops and saves to register the first time and pushes from register the second time
+
+Here's an example for `V` variables:
+
+    5VX D XXX D ;
+
+where the first debug outputs  `[5]\n` (since the top isn't popped for `V`), and the second debug outputs `[5 5 5 5]\n` (since three more `X`s have been pushed).
 
 ## Trailing newlines
 
