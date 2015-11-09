@@ -4,6 +4,7 @@ Welcome to the Gol><> wiki!
 
 # News/Updates
 ## Upcoming in 0.4.1
+* Possible changes to stack tape commands
 
 ## Changes in 0.4.0
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
