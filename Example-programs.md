@@ -20,7 +20,7 @@
 
 ## Truth machine
 
-    IEh1n
+    IZh1n
 
 ## Doubling function
 
