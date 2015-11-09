@@ -91,6 +91,8 @@ If no matching `w` is specified, `W <body> |` acts just like a `w:W|` loop by de
 
 If any of input operator hits EOF, an EOF flag is set in the interpreter. This flag can be checked for with `E`. The top of the stack is irrelevant, but will be popped when the `E` instruction is used.
 
+Note that `I` on an input like `"42"` doesn't count as hitting EOF, but the next use of `I`, which will push -1, does. On the other hand, `I` on an input like `"abcde"` *does* count as hitting EOF, since no number can be read.
+
 ## j for closure stack
 
 Sometimes you want to use one or more elements repeatedly in each iteration of a loop/function. Gol><>'s closure stack is one way of doing this.
