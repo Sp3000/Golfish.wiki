@@ -127,3 +127,11 @@ For instance,
     2*B
 
 starts by aliasing a doubling function (`2*B`) as `F`. `F` is then applied to each of 5, 6, 7, with the `D` debug after resulting in `[10 12 14]`.
+
+## L loop counter
+
+For `W` and `F` loops, `L` pushes a loop counter to the stack, initially starting at 0. For instance,
+
+    5FL3*|
+
+leaves the stack looking like `[0 3 6 9 12]`.
