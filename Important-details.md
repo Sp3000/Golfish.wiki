@@ -48,7 +48,7 @@ Here's an example for `V` variables:
 
     5VX D XXX D ;
 
-where the first debug outputs  `[5]\n` (since the top isn't popped for `V`), and the second debug outputs `[5 5 5 5]\n` (since three more `X`s have been pushed).
+where the first debug outputs  `[5]` (since the top isn't popped for `V`), and the second debug outputs `[5 5 5 5]` (since three more `X`s have been pushed).
 
 ## Trailing newlines
 
