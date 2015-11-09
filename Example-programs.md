@@ -79,7 +79,7 @@ e.g. `5 -> 5 16 8 4 2 1` (with newlines instead of spaces)
 
 ## FizzBuzz
 
-    `e2RFL3%zQS"Fizz"P|L5%zQS"Buzz"P|Q~aoC|LN|;
+    `e2RFL5%zR"zzuB"L3%zR"zziF"lQlRoaoC|LN|;
 
 ## [Small caps converter](https://codegolf.stackexchange.com/questions/60443/s%E1%B4%8D%E1%B4%80%CA%9F%CA%9F-c%E1%B4%80%E1%B4%98%EA%9C%B1-c%E1%B4%8F%C9%B4%E1%B4%A0%E1%B4%87%CA%80%E1%B4%9B%E1%B4%87%CA%80)
 
