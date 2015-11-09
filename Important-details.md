@@ -110,3 +110,18 @@ results in the numbers `n` to `n+9` inclusive, for an input integer `n`. The way
                    stack looks like [n L] here
          +N        Add and output
             ;      Terminate
+
+## A for function alias
+
+`A` acts like `V` in the sense that it overwrites the next character. `A` pops a single y value, to be used as the starting position of the function. For example:
+
+    1AF
+
+aliases `F` as a function which, when used, takes the instruction pointer to `(-1, 1)` moving rightward. The function can be returned from using `B`, or "break".
+
+For instance,
+
+    1AF 5F 6F 7F D;
+    2*B
+
+starts by aliasing a doubling function (`2*B`) as `F`. `F` is then applied to each of 5, 6, 7, with the `D` debug after resulting in `[10 12 14]`.
