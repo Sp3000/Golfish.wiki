@@ -3,7 +3,9 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
-## Upcoming in 0.4.0
+## Upcoming in 0.4.1
+
+## Changes in 0.4.0
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
 * `k` on an empty stack pushes 0 for all index values
 * `SD` pushes div first, then modulo on top
