@@ -18,6 +18,10 @@
 
     Iw:5)W:NM|;
 
+## Truth machine
+
+    IEh1n
+
 ## Doubling function
 
     1Ad 5dN 6dN 7dN ;
