@@ -39,3 +39,11 @@ e.g. filter for primes:
 ### Random int from 0 to n-1 (+5)
 
     Sx*S(
+
+### Convert to binary (+6)
+
+    W2SD$|
+
+### Convert from binary (+7)
+
+    lMF2*+|
