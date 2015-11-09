@@ -100,6 +100,7 @@ results in the numbers `n` to `n+9` inclusive, for an input integer `n`. The way
                    closure stack, pushing its elements every
                    iteration. The closure stack is then emptied
                    for the next loop/function
-        L          Push loop counter. For every iteration, the stack looks like [n L] here
+        L          Push loop counter. For every iteration, the
+                   stack looks like [n L] here
          +N        Add and output
             ;      Terminate
