@@ -3,8 +3,11 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
-## Upcoming in 0.4.1
-* Possible changes to stack tape commands
+## Changes in 0.4.1
+* A bug concerning teleporting within `Q|` has been fixed
+* The online interpreter now has a tick limit
+* `[ ] S]` have been temporarily removed from the online documentation, since they may be changed in the near future.
+* `D` outputs an additional preceeding newline if the last char output was not a newline.
 
 ## Changes in 0.4.0
 * `S"` operator acts like `"`, but prints chars one at a time instead of pushing to stack. (`S'` behaviour yet to be decided).
