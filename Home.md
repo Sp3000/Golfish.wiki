@@ -6,7 +6,7 @@ Welcome to the Gol><> wiki!
 ## Changes in 0.4.1
 * A bug concerning teleporting within `Q|` has been fixed
 * The online interpreter now has a tick limit
-* `[ ] S]` have been temporarily removed from the online documentation, since they may be changed in the near future.
+* `[ ] S]` have been temporarily removed from documentation, since they may be changed in the near future.
 * `D` outputs an additional preceeding newline if the last char output was not a newline.
 
 ## Changes in 0.4.0
