@@ -11,7 +11,7 @@
    * More maths functions
 * Complex numbers?
 * Command line arguments?
-* Operator for `:@`?
+* Operator for `:@` or `:@@`?
 
 ## Construct notes
 
