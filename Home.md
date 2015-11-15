@@ -3,6 +3,10 @@ Welcome to the Gol><> wiki!
 [Online interpreter](https://golfish.herokuapp.com)
 
 # News/Updates
+## Plans for 0.4.2
+* Change `ST` to be three char operators
+* Add `S1` for golden ratio
+
 ## Changes in 0.4.1
 * A bug concerning teleporting within `Q|` has been fixed
 * The online interpreter now has a tick limit
