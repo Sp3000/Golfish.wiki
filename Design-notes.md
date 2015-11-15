@@ -12,6 +12,7 @@
 * Complex numbers?
 * Command line arguments?
 * Operator for `:@` or `:@@`?
+* Constant ideas: `S5` for `180/pi`
 
 ## Construct notes
 
