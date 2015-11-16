@@ -7,9 +7,9 @@ The official Python interpreter tries to use `sympy` where possible, so it is re
 # News/Updates
 ## Plans for 0.4.2
 * Change `ST` to be three char operators
-* Add `S1` for golden ratio
+* Add `S1` for golden ratio and `S0 = pi/180` for degrees
 * Custom classes have been made for the internal data structures (see `structures.py`), making the interpreter code a bit cleaner.
-* Some support for symbolic calculations using sympy (offine interpreter only). To assist with this, a `-s` flag has been added to make `D` output the stack symbolically
+* If sympy is installed, calculations are now symbolic. To assist with this, a `-s` flag has been added to make `D` output the stack symbolically
 
 ## Changes in 0.4.1
 * A bug concerning teleporting within `Q|` has been fixed
