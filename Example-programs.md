@@ -110,3 +110,9 @@ Uses the `1/N` definition. Input as a list of numbers.
 ## [JARVIS](http://codegolf.stackexchange.com/q/60718/21487)
 
     I:Nw:9)WWaSD$|PlMF$:q*C+P|:N|;
+
+## [Parenthefiable binary numbers](http://codegolf.stackexchange.com/q/63999/21487)
+
+    IW2SDm$X@+$1km)?|$zh
+
+Jumping over end markers, mmm. It's a golfier way of breaking from the end of a loop.
