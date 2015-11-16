@@ -113,7 +113,7 @@ Uses the `1/N` definition. Input as a list of numbers.
 
 ## [Parenthefiable binary numbers](http://codegolf.stackexchange.com/q/63999/21487)
 
-    IW2SDm$X@+$1km)?|$zh
+    IW2SDm$X@+:}m)?|=h
 
 Jumping over end markers, mmm. It's a golfier way of breaking from the end of a loop.
 
