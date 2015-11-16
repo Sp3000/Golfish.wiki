@@ -6,6 +6,7 @@ Welcome to the Gol><> wiki!
 ## Plans for 0.4.2
 * Change `ST` to be three char operators
 * Add `S1` for golden ratio
+* Custom classes have been made for the internal data structures (see `structures.py`), making the interpreter code a bit cleaner.
 
 ## Changes in 0.4.1
 * A bug concerning teleporting within `Q|` has been fixed
