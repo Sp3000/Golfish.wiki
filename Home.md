@@ -2,6 +2,8 @@ Welcome to the Gol><> wiki!
 
 [Online interpreter](https://golfish.herokuapp.com)
 
+The official Python interpreter tries to use `sympy` where possible, so it is recommended that you install this module for more accurate results.
+
 # News/Updates
 ## Plans for 0.4.2
 * Change `ST` to be three char operators
