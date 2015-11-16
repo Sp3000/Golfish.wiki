@@ -154,3 +154,5 @@ The official interpreter now uses the sympy module to perform symbolic calculati
     2 15,X 5X h
 
 or `(2**(1/5))**5` results in `2` as expected, without floating point issues. If `sympy` is not installed however, floating points are used as a fallback.
+
+The `-s` flag can be used in conjunction with `D` to view the stack symbolically, e.g. after `2 15,` the stack can be seen to contain `[2 1/5]`.
