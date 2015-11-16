@@ -117,6 +117,6 @@ Uses the `1/N` definition. Input as a list of numbers.
 
 Jumping over end markers, mmm. It's a golfier way of breaking from the end of a loop.
 
-## [Phi not pi](http://codegolf.stackexchange.com/q/63710/21487) (with only `SP`)
+## [Phi not pi](http://codegolf.stackexchange.com/q/63710/21487)
 
     IFLPSPz+|M:jFLS%1=+|h
