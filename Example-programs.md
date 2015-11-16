@@ -116,3 +116,7 @@ Uses the `1/N` definition. Input as a list of numbers.
     IW2SDm$X@+$1km)?|$zh
 
 Jumping over end markers, mmm. It's a golfier way of breaking from the end of a loop.
+
+## [Phi not pi](http://codegolf.stackexchange.com/q/63710/21487) (with only `SP`)
+
+    IFLPSPz+|M:jFLS%1=+|h
