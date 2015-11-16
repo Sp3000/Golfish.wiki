@@ -146,3 +146,11 @@ For `W` and `F` loops, `L` pushes a loop counter to the stack, initially startin
 leaves the stack looking like `[0 3 6 9 12]`.
 
 When not in a loop, `L` pushes the loop counter for the last loop it exited from, i.e. the number of iterations of the last loop executed.
+
+## Symbolic calculations
+
+The official interpreter now uses the sympy module to perform symbolic calculations where possible, meaning that something like
+
+    2 15,X 5X h
+
+or `(2**(1/5))**5` results in `2` as expected, without floating point issues. If `sympy` is not installed however, floating points are used as a fallback.
