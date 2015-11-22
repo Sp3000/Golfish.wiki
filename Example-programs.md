@@ -120,3 +120,12 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [Phi not pi](http://codegolf.stackexchange.com/q/63710/21487)
 
     IFLPSPz+|M:jFLS%1=+|h
+
+## [Lucas/Fibonacci checker](https://codegolf.stackexchange.com/questions/64476/trump-needs-your-help-to-stop-the-starman)
+
+    IVN~211Aff&12f&2*+2+m$.
+    NF:2k+|lFN=}|lR+B
+    "ippiP"H
+    "sseN"H
+    "sacuL"H
+    "sivarT"H
