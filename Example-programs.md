@@ -123,7 +123,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 
 ## [Lucas/Fibonacci checker](https://codegolf.stackexchange.com/questions/64476/trump-needs-your-help-to-stop-the-starman)
 
-    IVN~211Aff&12f&2*+2+m$.
+    IVN~211Aff&12f&P2*+m$.
     NF:2k+|lFN=}|lR+B
     "ippiP"H
     "sseN"H
