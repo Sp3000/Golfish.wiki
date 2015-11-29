@@ -129,3 +129,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
     H"sseN"
     H"sacuL"
     H"sivarT"
+
+## [Very Simple Grid Marks](http://codegolf.stackexchange.com/q/65168/21487)
+
+    I0IjIFFPmk%:z`**`.+o|ao|;
