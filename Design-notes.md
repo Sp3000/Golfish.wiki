@@ -44,3 +44,8 @@ e.g. filter for primes:
 ### Convert from binary (+7)
 
     lMF2*+|
+
+### String index (+3-5 in most cases)
+
+    I1gH
+    abcdefgh
