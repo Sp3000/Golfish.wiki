@@ -12,6 +12,7 @@
 * Complex numbers?
 * Command line arguments?
 * Operator for `:@` or `:@@`?
+* `j` for `wW` loops should push at the `w`?
 
 ## Construct notes
 
