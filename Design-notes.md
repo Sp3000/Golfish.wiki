@@ -13,6 +13,8 @@
 * Command line arguments?
 * Operator for `:@` or `:@@`?
 * `j` for `wW` loops should push at the `w`?
+* Revamp `Tt` into `T|`
+* Make `W|` pop condition at end
 
 ## Construct notes
 
