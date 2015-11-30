@@ -133,3 +133,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [Very Simple Grid Marks](http://codegolf.stackexchange.com/q/65168/21487)
 
     IR0PIjIFF}:n|ao|;
+
+## [N Slab Slanted Slash Cake](https://codegolf.stackexchange.com/questions/65229/n-slab-slanted-slash-cake)
+
+    IVXFaLPR"/ "~`\aLPR"/ "`/|X2*PR~XR"\/"H
