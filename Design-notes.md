@@ -14,7 +14,8 @@
 * Operator for `:@` or `:@@`?
 * `j` for `wW` loops should push at the `w`?
 * Revamp `Tt` into `T|`
-* Make `W|` pop condition at end
+* Make `W|` pop condition at end?
+* `Q ... _ ... |` for ternary?
 
 ## Construct notes
 
