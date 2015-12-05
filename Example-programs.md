@@ -137,3 +137,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [N Slab Slanted Slash Cake](https://codegolf.stackexchange.com/questions/65229/n-slab-slanted-slash-cake)
 
     IVXFaLPR"/ "~`\aLPR"/ "`/|X2*PR~XR"\/"H
+
+## [Cover up zeroes in a list](http://codegolf.stackexchange.com/q/65770/21487)
+
+    IE;:Z~:N
