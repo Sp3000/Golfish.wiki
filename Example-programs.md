@@ -145,3 +145,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [nth Hilbert prime](https://codegolf.stackexchange.com/questions/65895/hilbert-primes-golf)
 
     5IF1wW4+::j4,2-1$FLP4*P%*|z||h
+
+## [Pythagoras' other leg](http://codegolf.stackexchange.com/q/65889/21487)
+
+    I:2X2RF:LSTh1%zqLN|;
