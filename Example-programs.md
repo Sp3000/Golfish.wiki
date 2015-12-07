@@ -1,3 +1,5 @@
+Note: Some examples on this page may be outdated
+
 ## Hello World
 
     "!dlroW ,olleH"H
