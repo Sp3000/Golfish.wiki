@@ -151,3 +151,9 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [Pythagoras' other leg](http://codegolf.stackexchange.com/q/65889/21487)
 
     I:2X2RF:LSTh1%zqLN|;
+
+## [Converging sums of a fractal sequence](Converging Sums of a Fractal Sequence)
+
+    1AF2AGIFh
+    :zqzB:G$MF+B
+    :2S,$2%qG!FB
