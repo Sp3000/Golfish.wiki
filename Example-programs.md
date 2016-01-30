@@ -161,3 +161,7 @@ Jumping over end markers, mmm. It's a golfier way of breaking from the end of a 
 ## [Product over an inclusive range](https://codegolf.stackexchange.com/questions/66202/product-over-a-range)
 
     I:I$-F:P|lMR*h
+
+## [n-bonacci](https://codegolf.stackexchange.com/questions/70476/print-the-n-bonacci-sequence)
+
+    IVnR1IF{nKNnMR+|;
